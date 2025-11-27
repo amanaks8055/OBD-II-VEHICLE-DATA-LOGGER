@@ -1,5 +1,5 @@
-python-OBD
-==========
+Aman Sharma thisproject
+=======================
 
 A python module for handling realtime sensor data from OBD-II vehicle
 ports. Works with ELM327 OBD-II adapters, and is fit for the Raspberry
@@ -77,10 +77,5 @@ License
 -------
 
 GNU GPL v2
-
-This library is forked from:
-
--   <https://github.com/peterh/pyobd>
--   <https://github.com/Pbartek/pyobd-pi>
 
 Enjoy and drive safe!

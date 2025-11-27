@@ -1,5 +1,5 @@
-site_name: python-OBD
-repo_url: https://github.com/brendan-w/python-OBD
+site_name: Aman Sharma thisproject
+repo_url: https://github.com/amanaks8055/OBD-II-VEHICLE-DATA-LOGGER
 repo_name: GitHub
 extra_javascript:
 - assets/extra.js

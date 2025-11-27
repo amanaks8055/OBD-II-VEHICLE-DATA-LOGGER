@@ -1,11 +1,8 @@
 [project]
-name = "obd"
+name = "Aman Sharma thisproject"
 version = "0.7.3"
 authors = [
-  { name="Brendan Whitfield", email="me@brendan-w.com" },
-  { name="Alistair Francis", email="alistair@alistair23.me" },
-  { name="Paul Bartek" },
-  { name="Peter Harris" },
+  { name="Aman Sharma" },
 ]
 description = "Serial module for handling live sensor data from a vehicle's OBD-II port"
 readme = "README.md"
@@ -32,5 +29,5 @@ license = "GPL-2.0-only"
 license-files = ["LICENSE"]
 
 [project.urls]
-Homepage = "https://github.com/brendan-w/python-OBD"
-Issues = "https://github.com/brendan-w/python-OBD/issues"
+Homepage = "https://github.com/amanaks8055/OBD-II-VEHICLE-DATA-LOGGER"
+Issues = "https://github.com/amanaks8055/OBD-II-VEHICLE-DATA-LOGGER/issues"
